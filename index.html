@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Generator haseł</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>Generator haseł</h2>
+
+    <input type="number" id="dlugosc" placeholder="Długość hasła"><br>
+
+    <label><input type="checkbox" id="male" checked> Małe litery</label><br>
+    <label><input type="checkbox" id="duze"> Duże litery</label><br>
+    <label><input type="checkbox" id="cyfry"> Cyfry</label><br>
+    <label><input type="checkbox" id="znaki"> Znaki specjalne</label><br>
+
+    <button onclick="generuj()">Generuj</button>
+
+    <p id="wynik"></p>
+</div>
+<p class="footer">© 2026 Wszystkie prawa zastrzeżone | Springusiek</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>

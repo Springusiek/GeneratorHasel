@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* kontener na środek */
+.box {
+    background: #222;
+    padding: 25px;
+    border-radius: 12px;
+    display: inline-block;
+    margin: auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* inputy i button */
+input, button {
+    margin: 6px;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+/* button hover */
+button {
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* wynik */
+#wynik {
+    margin-top: 15px;
+    font-weight: bold;
+    color: lime;
+    word-break: break-all;
+}
+
+/* footer */
+.footer {
+    margin-top: auto;
+    padding: 10px;
+    font-size: 14px;
+    color: #888;
+    border-top: 1px solid #333;
+}
